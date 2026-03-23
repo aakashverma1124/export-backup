@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: export-backup
+
+aws:
+  region: us-east-1
